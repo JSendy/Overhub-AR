@@ -1,0 +1,82 @@
+{
+  "repository": "EASEND/advancedfx",
+  "commit": "cf8dbafe237dd6806c160a940a6d90646567d5cb",
+  "tree": "2f6d34e23d0802fb074c8281cac9fc747fe20158",
+  "signed_commit": false,
+  "parent": "d732556bb62d8e6b594cec23dcb3f5ebe2f43fbe",
+  "action_id": 46122082827,
+  "attempt": 1,
+  "release_tag": "shud-ar-v2.193.2-5",
+  "observed_release_tag_commit": "d732556bb62d8e6b594cec23dcb3f5ebe2f43fbe",
+  "release_immutable": false,
+  "asset_metadata": {
+    "name": "hlae-shud-ar-v2.193.2.zip",
+    "id": 803710773,
+    "size": 9570662,
+    "digest": "sha256:42c3b4bb06d94c6f33eaee87481479ab3d8da2ddceb31db27eb28b067235cf40"
+  },
+  "source_candidate_git_blobs": {
+    "AfxHookSource2/CMakeLists.txt": "e4237629697b415fa6aee0d0aa4ca9e1916489cd",
+    "AfxHookSource2/CampathDrawer.cpp": "beadd30b35078a82518492be0e8196f71831b2a2",
+    "AfxHookSource2/MirvAr.cpp": "fa79bcf682d04e32e83b11f524f3f8a0e9a4a05e",
+    "AfxHookSource2/MirvAr.h": "adf6e1c58102e4ece8181416e88cdbf979cb22d4",
+    "AfxHookSource2/RenderSystemDX11Hooks.cpp": "fcb93f4705fc94bc39a3353b0b19f55d2f58f8d9"
+  },
+  "preserve_notice": "17c37b8856037186f5ae6c2aaa3f0faf57b56192",
+  "gitlinks_reference_only": [
+    {
+      "path": "deps/dev/wxl-po-tools",
+      "repo": "advancedfx/wxl-po-tools",
+      "commit": "de3cadf2a621d2870cac40e182276442e1a7be67",
+      "review": "GPL v3 text. Development tool. Review separately."
+    },
+    {
+      "path": "deps/release/Detours",
+      "repo": "advancedfx/Detours",
+      "commit": "4b8c659f549b0ab21cf649377c7a84eb708f5e68",
+      "review": "MIT"
+    },
+    {
+      "path": "deps/release/contrib",
+      "repo": "advancedfx/contrib",
+      "commit": "cac2fd360f6736bf2159cbbfae645759c8d04740",
+      "review": "Contributor records. No general license visible. Do not import."
+    },
+    {
+      "path": "deps/release/easywsclient",
+      "repo": "advancedfx/easywsclient",
+      "commit": "4b8bead6a1568abd099792fff09dfeffddf5873b",
+      "review": "MIT"
+    },
+    {
+      "path": "deps/release/halflife",
+      "repo": "advancedfx/halflife",
+      "commit": "5d761709a31ce1e71488f2668321de05f791b405",
+      "review": "Valve Half Life 1 SDK. Free-only distribution with notices. Contact Valve re commercial use. Do not import."
+    },
+    {
+      "path": "deps/release/injector",
+      "repo": "advancedfx/injector",
+      "commit": "f9a3bed554f06ce68f83bca8ba373c6e8610f415",
+      "review": "MIT source. Verify separate binary assets."
+    },
+    {
+      "path": "deps/release/l10n",
+      "repo": "advancedfx/l10n",
+      "commit": "7eaa428f0449e6600fa583c1fc1abdcb8990d243",
+      "review": "MIT"
+    },
+    {
+      "path": "deps/release/prop",
+      "repo": "advancedfx/advancedfx-prop",
+      "commit": "26b2a9fecfcfecdf0a206ee348a492323eadacbd",
+      "review": "Proprietary per repo description. Missing general license. Do not import."
+    },
+    {
+      "path": "deps/release/rapidxml",
+      "repo": "advancedfx/rapidxml",
+      "commit": "934558540206efe0796c4ab04a45fda23cb7110f",
+      "review": "Boost 1.0 or MIT"
+    }
+  ]
+}

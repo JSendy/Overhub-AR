@@ -1,0 +1,9 @@
+{
+  "LICENSE": "f6e4fe4d5f7cad8bd8210b0025019f8d799bcba988305987e0e60e81922e4f91",
+  "source-evidence.json": "74ca7acdd2c604342bfd0e7fde519d742ec1a5bcf0aca392a29d15ab6cc18351",
+  "upstream/AfxHookSource2/CMakeLists.txt": "04442b446f34a74d1e59b0a93875a3d42ab438417db0d2707985879d3f404924",
+  "upstream/AfxHookSource2/CampathDrawer.cpp": "2d440fe300f0a194b127f34b7d96d217511987a835807a7d80c8d586b26cf9fd",
+  "upstream/AfxHookSource2/MirvAr.cpp": "245e9f6ba838f55aa0cbbb79365cde75eae0bdbf2134df6c4c9af7fdb668dc2d",
+  "upstream/AfxHookSource2/MirvAr.h": "4a84a3b37c5f041d85efdfaf23b10a92d3a97f3e6ad60f50c2b562b7ae24ffcb",
+  "upstream/AfxHookSource2/RenderSystemDX11Hooks.cpp": "74b76dca6040530654072a09fc044cc4d4800b5f3029eb85c9a9c9d33aa64e46"
+}
